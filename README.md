@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Shanzay!
 
-<!--
-**ShanzayShahab/ShanzayShahab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student at Riyadh Elm University
 
-Here are some ideas to get you started:
+### Currently
+- Learning Java and Object-Oriented Programming
+- Strengthening my problem-solving and software development skills
+- Exploring cloud computing and AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills & Technologies
+- Java
+- Git & GitHub
+- AWS Cloud Fundamentals
+
+### Projects
+Coming soon!
+
+### Connect with Me
+[LinkedIn]([https://www.linkedin.com/in/shanzayshahab/])
